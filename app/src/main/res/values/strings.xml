@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Api_conecction_Avanzada</string>
+    <string name="producto_item">Producto Item</string>
+    <string name="precio_item">precio\n</string>
+    <string name="gesti_n_de_productos">Gestión de Productos</string>
+    <string name="agregar_producto">Agregar Producto</string>
+    <string name="nombre_del_producto">Nombre del producto</string>
+    <string name="precio">Precio</string>
+    <string name="unidad_de_medida">Unidad de medida</string>
+    <string name="categor_a">Categoría</string>
+    <string name="agregar">Agregar Producto</string>
+    <string name="lista_de_productos">Lista de Productos</string>
+</resources>
